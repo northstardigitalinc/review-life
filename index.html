@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Review Life — Accounting, Tax &amp; Advisory for Growing Businesses</title>
+<meta name="description" content="Review Life is a full-service accounting firm offering tax preparation, bookkeeping, financial planning, and business advisory for small and medium businesses and individuals. Book a free consultation." />
+<meta name="theme-color" content="#0B1B33" />
+<meta property="og:title" content="Review Life — Accounting &amp; Advisory" />
+<meta property="og:description" content="Tax prep, bookkeeping, financial planning, and business advisory. Book your free consultation today." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Serif:wght@400;500;600&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AccountingService",
+  "name": "Review Life",
+  "description": "Full-service accounting firm — tax preparation, bookkeeping, financial planning, and business advisory.",
+  "areaServed": "United States",
+  "priceRange": "$$",
+  "serviceType": ["Tax Preparation", "Bookkeeping", "Financial Planning", "Business Advisory"]
+}
+</script>
+<style>
+  :root{
+    --navy:#0B1B33; --navy-2:#12294a; --navy-3:#1b3a63;
+    --emerald:#0FA968; --emerald-dark:#0B8a54; --emerald-soft:#E6F6EE;
+    --ink:#0F172A; --muted:#5A6B82; --line:#E4E9F0;
+    --bg:#FFFFFF; --bg-soft:#F6F8FB; --gold:#C9A24B;
+    --radius:16px; --shadow-sm:0 1px 2px rgba(11,27,51,.06);
+    --shadow:0 12px 34px -12px rgba(11,27,51,.22);
+    --shadow-lg:0 30px 60px -24px rgba(11,27,51,.35);
+    --ease:cubic-bezier(.22,1,.36,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'IBM Plex Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.6;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  h1,h2,h3{line-height:1.12;letter-spacing:-.02em;font-weight:600}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 24px}
+  .eyebrow{font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--emerald-dark)}
+  .serif{font-family:'IBM Plex Serif',Georgia,serif}
+
+  /* Buttons */
+  .btn{display:inline-flex;align-items:center;gap:.55rem;font-weight:600;font-size:1rem;
+    padding:.95rem 1.6rem;border-radius:12px;cursor:pointer;border:1px solid transparent;
+    transition:transform .2s var(--ease),box-shadow .2s var(--ease),background .2s var(--ease);
+    will-change:transform}
+  .btn-primary{background:var(--emerald);color:#fff;box-shadow:0 10px 24px -10px rgba(15,169,104,.7)}
+  .btn-primary:hover{background:var(--emerald-dark);transform:translateY(-2px);box-shadow:0 16px 30px -10px rgba(15,169,104,.8)}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.28)}
+  .btn-ghost:hover{background:rgba(255,255,255,.08);transform:translateY(-2px)}
+  .btn-dark{background:var(--navy);color:#fff}
+  .btn-dark:hover{background:var(--navy-2);transform:translateY(-2px)}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.85);
+    backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.22rem;letter-spacing:-.02em;color:var(--navy)}
+  .brand .mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--navy),var(--navy-3));
+    display:grid;place-items:center;color:var(--emerald);box-shadow:var(--shadow-sm)}
+  .brand .mark svg{width:20px;height:20px}
+  .nav-links{display:flex;align-items:center;gap:2rem}
+  .nav-links a{color:var(--muted);font-weight:500;font-size:.95rem;transition:color .2s}
+  .nav-links a:hover{color:var(--navy)}
+  .nav-cta{display:flex;align-items:center;gap:1rem}
+  .menu-btn{display:none;background:none;border:0;cursor:pointer;padding:8px;color:var(--navy)}
+
+  /* Hero */
+  .hero{position:relative;background:
+     radial-gradient(1200px 500px at 80% -10%,rgba(15,169,104,.16),transparent 60%),
+     linear-gradient(180deg,var(--navy) 0%,var(--navy-2) 100%);
+     color:#fff;overflow:hidden;padding:88px 0 96px}
+  .hero::after{content:"";position:absolute;inset:0;opacity:.5;pointer-events:none;
+     background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);
+     background-size:46px 46px;mask-image:radial-gradient(700px 400px at 25% 30%,#000,transparent 75%)}
+  .hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+  .hero .pill{display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:500;
+     background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#DCE6F5;
+     padding:.4rem .85rem;border-radius:999px;margin-bottom:22px}
+  .pill .dot{width:8px;height:8px;border-radius:50%;background:var(--emerald);box-shadow:0 0 0 4px rgba(15,169,104,.25)}
+  .hero h1{font-size:clamp(2.3rem,4.6vw,3.5rem);color:#fff;margin-bottom:20px}
+  .hero h1 .accent{color:#7FE3B3}
+  .hero p.lead{font-size:1.16rem;color:#C4D1E4;max-width:34rem;margin-bottom:32px}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:30px}
+  .hero-trust{display:flex;align-items:center;gap:20px;color:#9FB1CC;font-size:.9rem;flex-wrap:wrap}
+  .hero-trust .stars{color:var(--gold);letter-spacing:2px}
+
+  /* Hero form card */
+  .quote-card{background:#fff;color:var(--ink);border-radius:20px;padding:28px;box-shadow:var(--shadow-lg)}
+  .quote-card h3{font-size:1.28rem;color:var(--navy);margin-bottom:4px}
+  .quote-card .sub{color:var(--muted);font-size:.92rem;margin-bottom:18px}
+  .field{margin-bottom:13px}
+  .field label{display:block;font-size:.82rem;font-weight:600;color:var(--navy);margin-bottom:6px}
+  .field input,.field select{width:100%;padding:.8rem .9rem;border:1px solid var(--line);border-radius:11px;
+     font:inherit;font-size:.95rem;color:var(--ink);background:var(--bg-soft);transition:border .2s,box-shadow .2s}
+  .field input:focus,.field select:focus{outline:none;border-color:var(--emerald);box-shadow:0 0 0 3px rgba(15,169,104,.15);background:#fff}
+  .quote-card .btn{width:100%;justify-content:center;margin-top:6px}
+  .quote-card .fineprint{font-size:.76rem;color:var(--muted);text-align:center;margin-top:12px}
+  .form-success{display:none;text-align:center;padding:20px 8px}
+  .form-success svg{width:52px;height:52px;color:var(--emerald);margin:0 auto 10px}
+  .form-success h3{margin-bottom:6px}
+
+  /* Logos / trust bar */
+  .trustbar{background:var(--bg-soft);border-bottom:1px solid var(--line);padding:26px 0}
+  .trustbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  .trustbar .label{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  .trustbar .marks{display:flex;gap:38px;flex-wrap:wrap;align-items:center;color:var(--navy);font-weight:600;opacity:.7}
+  .trustbar .marks span{display:inline-flex;align-items:center;gap:.5rem;font-size:1rem}
+
+  /* Sections */
+  section.pad{padding:96px 0}
+  .head{text-align:center;max-width:640px;margin:0 auto 56px}
+  .head h2{font-size:clamp(1.9rem,3.4vw,2.6rem);color:var(--navy);margin:14px 0 14px}
+  .head p{color:var(--muted);font-size:1.08rem}
+
+  /* Services */
+  .grid-services{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .service{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+     padding:30px;transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s;overflow:hidden}
+  .service::before{content:"";position:absolute;left:0;top:0;height:100%;width:4px;background:var(--emerald);
+     transform:scaleY(0);transform-origin:top;transition:transform .35s var(--ease)}
+  .service:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent}
+  .service:hover::before{transform:scaleY(1)}
+  .service .ico{width:52px;height:52px;border-radius:13px;background:var(--emerald-soft);color:var(--emerald-dark);
+     display:grid;place-items:center;margin-bottom:18px}
+  .service .ico svg{width:26px;height:26px}
+  .service h3{font-size:1.28rem;color:var(--navy);margin-bottom:10px}
+  .service p{color:var(--muted);font-size:.97rem;margin-bottom:16px}
+  .service ul{list-style:none;display:grid;gap:8px}
+  .service li{display:flex;gap:.6rem;align-items:flex-start;font-size:.92rem;color:var(--ink)}
+  .service li svg{width:17px;height:17px;color:var(--emerald);flex:none;margin-top:3px}
+
+  /* About / why */
+  .about{background:var(--navy);color:#fff}
+  .about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+  .about .eyebrow{color:#7FE3B3}
+  .about h2{color:#fff;font-size:clamp(1.9rem,3.4vw,2.5rem);margin:14px 0 18px}
+  .about p{color:#C4D1E4;font-size:1.05rem;margin-bottom:18px}
+  .about .points{display:grid;gap:18px;margin-top:24px}
+  .about .point{display:flex;gap:14px;align-items:flex-start}
+  .about .point .pico{width:44px;height:44px;border-radius:11px;background:rgba(127,227,179,.14);
+     color:#7FE3B3;display:grid;place-items:center;flex:none}
+  .about .point .pico svg{width:22px;height:22px}
+  .about .point h4{color:#fff;font-size:1.05rem;margin-bottom:3px}
+  .about .point p{color:#A9BAD3;font-size:.94rem;margin:0}
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .stat{background:linear-gradient(160deg,var(--navy-2),var(--navy-3));border:1px solid rgba(255,255,255,.08);
+     border-radius:var(--radius);padding:26px 24px}
+  .stat .num{font-size:2.5rem;font-weight:700;color:#7FE3B3;letter-spacing:-.03em;font-family:'IBM Plex Serif',serif}
+  .stat .lbl{color:#B7C6DD;font-size:.92rem;margin-top:4px}
+
+  /* Process */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:step}
+  .step{position:relative;padding:28px;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+  .step .n{width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;
+     font-weight:700;font-family:'IBM Plex Serif',serif;margin-bottom:16px}
+  .step h3{font-size:1.15rem;color:var(--navy);margin-bottom:8px}
+  .step p{color:var(--muted);font-size:.95rem}
+
+  /* Testimonials */
+  .tests{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .test{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow-sm);
+     transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+  .test:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .test .stars{color:var(--gold);letter-spacing:2px;margin-bottom:14px}
+  .test blockquote{font-size:1rem;color:var(--ink);margin-bottom:20px;line-height:1.65}
+  .test .who{display:flex;align-items:center;gap:12px}
+  .test .av{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--navy-3));
+     color:#fff;display:grid;place-items:center;font-weight:600}
+  .test .who .nm{font-weight:600;color:var(--navy);font-size:.95rem}
+  .test .who .ro{color:var(--muted);font-size:.85rem}
+
+  /* CTA */
+  .cta{position:relative;background:linear-gradient(135deg,var(--emerald-dark),var(--emerald));color:#fff;overflow:hidden}
+  .cta::after{content:"";position:absolute;inset:0;opacity:.35;
+     background-image:radial-gradient(600px 300px at 85% 20%,rgba(255,255,255,.35),transparent 60%)}
+  .cta .wrap{position:relative;z-index:2;text-align:center;padding:84px 24px}
+  .cta h2{color:#fff;font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:16px}
+  .cta p{color:rgba(255,255,255,.92);font-size:1.15rem;max-width:40rem;margin:0 auto 32px}
+  .cta .btn-white{background:#fff;color:var(--emerald-dark)}
+  .cta .btn-white:hover{transform:translateY(-2px);box-shadow:0 18px 34px -12px rgba(0,0,0,.4)}
+  .cta .row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+  /* Footer */
+  footer{background:var(--navy);color:#9FB1CC;padding:64px 0 32px}
+  .foot{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:36px}
+  footer .brand{color:#fff;margin-bottom:14px}
+  footer p.desc{font-size:.95rem;max-width:22rem}
+  footer h5{color:#fff;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}
+  footer ul{list-style:none;display:grid;gap:10px}
+  footer ul a{color:#9FB1CC;font-size:.94rem;transition:color .2s}
+  footer ul a:hover{color:#7FE3B3}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding-top:24px;
+     display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.86rem}
+
+  /* Reveal animation */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+  .reveal.in{opacity:1;transform:none}
+  .reveal[data-d="1"]{transition-delay:.08s}
+  .reveal[data-d="2"]{transition-delay:.16s}
+  .reveal[data-d="3"]{transition-delay:.24s}
+  @media (prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none}
+    html{scroll-behavior:auto}
+    .btn,.service,.test{transition:none}
+  }
+
+  /* Responsive */
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;gap:40px}
+    .about .wrap{grid-template-columns:1fr;gap:40px}
+    .grid-services{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    .tests{grid-template-columns:1fr}
+    .foot{grid-template-columns:1fr 1fr}
+    .nav-links{display:none}
+    .menu-btn{display:block}
+    .nav-links.open{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;
+      background:#fff;border-bottom:1px solid var(--line);padding:18px 24px;gap:14px;z-index:60}
+  }
+  @media (max-width:560px){
+    section.pad{padding:64px 0}
+    .hero{padding:56px 0 64px}
+    .stats{grid-template-columns:1fr}
+    .foot{grid-template-columns:1fr}
+    .hero-actions .btn{width:100%;justify-content:center}
+    .cta .row .btn{width:100%;justify-content:center}
+    .nav-cta .btn{display:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Review Life home">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l3-3 3 3 5-6"/></svg>
+      </span>
+      Review&nbsp;Life
+    </a>
+    <nav class="nav-links" id="navlinks">
+      <a href="#services">Services</a>
+      <a href="#about">Why Us</a>
+      <a href="#process">How It Works</a>
+      <a href="#testimonials">Clients</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:+18005550123" class="nav-links" style="color:var(--muted);font-weight:500;font-size:.95rem">(800) 555-0123</a>
+      <a href="#consult" class="btn btn-dark" toolname="scroll_to_consultation" tooldescription="Scroll to the free consultation booking form">Free Consultation</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="pill reveal"><span class="dot"></span> Trusted by 500+ businesses &amp; individuals</span>
+      <h1 class="reveal" data-d="1">Accounting that helps you <span class="accent">keep more of what you earn</span></h1>
+      <p class="lead reveal" data-d="2">Review Life gives small and medium businesses — and busy individuals — a dedicated accounting team for tax, bookkeeping, financial planning, and advisory. Clear numbers, proactive advice, zero surprises.</p>
+      <div class="hero-actions reveal" data-d="2">
+        <a href="#consult" class="btn btn-primary" toolname="book_free_consultation" tooldescription="Jump to the form to book a free 30-minute consultation">Book a Free Consultation
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#services" class="btn btn-ghost">Explore Services</a>
+      </div>
+      <div class="hero-trust reveal" data-d="3">
+        <span><span class="stars">★★★★★</span> 4.9/5 average rating</span>
+        <span>·</span>
+        <span>Licensed CPAs &amp; EAs</span>
+        <span>·</span>
+        <span>IRS e-file authorized</span>
+      </div>
+    </div>
+
+    <!-- Consultation form card -->
+    <div class="quote-card reveal" data-d="2" id="consult">
+      <form id="consultForm" novalidate>
+        <h3>Get your free consultation</h3>
+        <p class="sub">30 minutes with a licensed accountant. No cost, no obligation.</p>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" placeholder="Jordan Ellis" required
+            toolname="set_consultation_name" tooldescription="Enter the prospect's full name for the consultation request" />
+        </div>
+        <div class="field">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@company.com" required
+            toolname="set_consultation_email" tooldescription="Enter the prospect's email address" />
+        </div>
+        <div class="field">
+          <label for="service">What do you need help with?</label>
+          <select id="service" name="service"
+            toolname="select_consultation_service" tooldescription="Select the accounting service the prospect is interested in: Tax Preparation, Bookkeeping, Financial Planning, or Business Advisory">
+            <option value="Tax Preparation">Tax Preparation</option>
+            <option value="Bookkeeping">Bookkeeping</option>
+            <option value="Financial Planning">Financial Planning</option>
+            <option value="Business Advisory">Business Advisory</option>
+            <option value="Not sure yet">Not sure yet</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary"
+          toolname="submit_consultation_request" tooldescription="Submit the free consultation request form with the entered name, email, and selected service">
+          Request My Free Consultation
+        </button>
+        <p class="fineprint">🔒 Your information is confidential and never shared.</p>
+      </form>
+      <div class="form-success" id="formSuccess">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg>
+        <h3>Thank you!</h3>
+        <p class="sub">We've received your request. A Review Life accountant will reach out within one business day.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trustbar">
+  <div class="wrap">
+    <span class="label">Serving businesses &amp; individuals across</span>
+    <div class="marks">
+      <span>Retail &amp; E-commerce</span>
+      <span>Professional Services</span>
+      <span>Real Estate</span>
+      <span>Healthcare</span>
+      <span>Freelancers</span>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="pad" id="services">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow reveal">What we do</span>
+      <h2 class="reveal" data-d="1">Full-service accounting under one roof</h2>
+      <p class="reveal" data-d="2">From day-to-day books to long-term strategy, our team handles the numbers so you can focus on running and growing.</p>
+    </div>
+    <div class="grid-services">
+      <article class="service reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h2"/></svg></div>
+        <h3>Tax Preparation &amp; Planning</h3>
+        <p>Accurate filings and year-round strategies that legally minimize what you owe — for both business and personal returns.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Federal, state &amp; multi-state returns</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Proactive deduction &amp; credit planning</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> IRS audit support &amp; representation</li>
+        </ul>
+      </article>
+      <article class="service reveal" data-d="1">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><rect x="7" y="12" width="3" height="6"/><rect x="12" y="8" width="3" height="10"/><rect x="17" y="5" width="3" height="13"/></svg></div>
+        <h3>Bookkeeping</h3>
+        <p>Clean, reconciled books every month with clear reports you can actually understand — never scramble at tax time again.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Monthly reconciliations &amp; reporting</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Payroll &amp; accounts payable/receivable</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> QuickBooks &amp; Xero setup &amp; cleanup</li>
+        </ul>
+      </article>
+      <article class="service reveal" data-d="2">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+        <h3>Financial Planning</h3>
+        <p>Personalized roadmaps for cash flow, retirement, and wealth — so every financial decision moves you toward your goals.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Cash-flow &amp; budgeting strategy</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Retirement &amp; investment guidance</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Estate &amp; succession planning</li>
+        </ul>
+      </article>
+      <article class="service reveal" data-d="3">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+        <h3>Business Advisory</h3>
+        <p>A strategic partner in your corner — from entity structure to growth financing — helping you make confident decisions.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Entity selection &amp; formation (LLC, S-Corp)</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> KPI dashboards &amp; forecasting</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Financing &amp; profitability advice</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT / WHY -->
+<section class="about pad" id="about">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow reveal">Why Review Life</span>
+      <h2 class="reveal" data-d="1">Numbers you trust, from people who pick up the phone</h2>
+      <p class="reveal" data-d="2">We founded Review Life on a simple belief: accounting should give you clarity and confidence, not confusion. Our licensed CPAs and Enrolled Agents combine big-firm expertise with the personal attention only a dedicated team can offer.</p>
+      <div class="points">
+        <div class="point reveal" data-d="2">
+          <div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div><h4>Licensed &amp; accountable</h4><p>CPAs and IRS Enrolled Agents who stand behind every return and every recommendation.</p></div>
+        </div>
+        <div class="point reveal" data-d="2">
+          <div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <div><h4>Proactive, year-round</h4><p>We flag opportunities and risks before deadlines — not after — so you're never caught off guard.</p></div>
+        </div>
+        <div class="point reveal" data-d="3">
+          <div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <div><h4>A dedicated team</h4><p>One point of contact who knows your business — no call centers, no getting passed around.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat reveal"><div class="num">500+</div><div class="lbl">Clients served nationwide</div></div>
+      <div class="stat reveal" data-d="1"><div class="num">$14M+</div><div class="lbl">In tax savings identified</div></div>
+      <div class="stat reveal" data-d="2"><div class="num">15+</div><div class="lbl">Years of combined expertise</div></div>
+      <div class="stat reveal" data-d="3"><div class="num">4.9★</div><div class="lbl">Average client rating</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="pad" id="process" style="background:var(--bg-soft)">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow reveal">How it works</span>
+      <h2 class="reveal" data-d="1">Getting started takes three simple steps</h2>
+      <p class="reveal" data-d="2">No jargon, no long onboarding. We make switching to Review Life effortless.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="n">1</div><h3>Book your free consult</h3><p>Tell us about your situation in a relaxed 30-minute call. We listen first and identify where we can help.</p></div>
+      <div class="step reveal" data-d="1"><div class="n">2</div><h3>Get your custom plan</h3><p>We build a clear, fixed-fee plan tailored to your needs — tax, books, planning, or advisory. No surprises.</p></div>
+      <div class="step reveal" data-d="2"><div class="n">3</div><h3>Relax &amp; grow</h3><p>Your dedicated team handles the numbers and keeps you informed, so you can focus on what matters most.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="pad" id="testimonials">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow reveal">Client stories</span>
+      <h2 class="reveal" data-d="1">Trusted by owners and individuals alike</h2>
+      <p class="reveal" data-d="2">Real results from businesses and people who made the switch to Review Life.</p>
+    </div>
+    <div class="tests">
+      <article class="test reveal">
+        <div class="stars">★★★★★</div>
+        <blockquote>"Review Life found deductions our old accountant missed for years. They saved our restaurant over $22,000 in the first tax season alone — and they actually explain things."</blockquote>
+        <div class="who"><div class="av">MR</div><div><div class="nm">Maria Reyes</div><div class="ro">Owner, Coastline Bistro</div></div></div>
+      </article>
+      <article class="test reveal" data-d="1">
+        <div class="stars">★★★★★</div>
+        <blockquote>"Switching our books to Review Life was the best operational decision we made. Monthly reports are clear, always on time, and I finally understand my cash flow."</blockquote>
+        <div class="who"><div class="av">DT</div><div><div class="nm">David Tran</div><div class="ro">Founder, Northgate E-commerce</div></div></div>
+      </article>
+      <article class="test reveal" data-d="2">
+        <div class="stars">★★★★★</div>
+        <blockquote>"As a freelancer, taxes always terrified me. My accountant at Review Life made it painless and set up a plan for retirement I never thought I could afford. Truly a partner."</blockquote>
+        <div class="who"><div class="av">SK</div><div><div class="nm">Sarah Kim</div><div class="ro">Independent Consultant</div></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="cta">
+  <div class="wrap">
+    <h2 class="reveal">Ready for accounting that gives you peace of mind?</h2>
+    <p class="reveal" data-d="1">Book your free, no-obligation consultation today. In 30 minutes you'll know exactly how Review Life can save you time, money, and stress.</p>
+    <div class="row reveal" data-d="2">
+      <a href="#consult" class="btn btn-white" toolname="book_free_consultation_cta" tooldescription="Scroll to the consultation form to book a free consultation from the closing call-to-action">Book Your Free Consultation</a>
+      <a href="tel:+18005550123" class="btn btn-ghost" style="border-color:rgba(255,255,255,.55)">Call (800) 555-0123</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="brand">
+          <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l3-3 3 3 5-6"/></svg></span>
+          Review&nbsp;Life
+        </div>
+        <p class="desc">Full-service accounting, tax, and advisory for small and medium businesses and individuals. Clarity, confidence, and more of what you earn.</p>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#services">Tax Preparation</a></li>
+          <li><a href="#services">Bookkeeping</a></li>
+          <li><a href="#services">Financial Planning</a></li>
+          <li><a href="#services">Business Advisory</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#about">Why Us</a></li>
+          <li><a href="#process">How It Works</a></li>
+          <li><a href="#testimonials">Client Stories</a></li>
+          <li><a href="#consult">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Get in touch</h5>
+        <ul>
+          <li><a href="tel:+18005550123">(800) 555-0123</a></li>
+          <li><a href="mailto:hello@reviewlife.com">hello@reviewlife.com</a></li>
+          <li><a href="#consult">Free Consultation</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Review Life Accounting. All rights reserved.</span>
+      <span>Licensed CPAs &amp; IRS Enrolled Agents · IRS e-file authorized</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  // Scroll reveal (Framer-Motion-style spring reveal)
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  // Mobile menu
+  var mb = document.getElementById('menuBtn'), nl = document.getElementById('navlinks');
+  if(mb){ mb.addEventListener('click', function(){ nl.classList.toggle('open'); }); }
+  document.querySelectorAll('#navlinks a').forEach(function(a){
+    a.addEventListener('click', function(){ nl.classList.remove('open'); });
+  });
+
+  // Consultation form
+  var form = document.getElementById('consultForm'),
+      success = document.getElementById('formSuccess');
+  function submitConsultation(data){
+    try{
+      var leads = JSON.parse(localStorage.getItem('rl_leads')||'[]');
+      leads.push(Object.assign({ts:new Date().toISOString()}, data));
+      localStorage.setItem('rl_leads', JSON.stringify(leads));
+    }catch(e){}
+    if(form) form.style.display='none';
+    if(success) success.style.display='block';
+    return {status:'ok', message:'Consultation request received'};
+  }
+  if(form){
+    form.addEventListener('submit', function(ev){
+      ev.preventDefault();
+      var name=document.getElementById('name').value.trim();
+      var email=document.getElementById('email').value.trim();
+      if(!name || !email || email.indexOf('@')<0){ alert('Please enter your name and a valid email.'); return; }
+      submitConsultation({name:name, email:email, service:document.getElementById('service').value});
+    });
+  }
+
+  // ---- WebMCP integration (mandatory) ----
+  function initWebMCP(){
+    if(typeof WebMCP === 'undefined') return;
+    try{
+      var mcp = new WebMCP();
+      mcp.registerTool('book_free_consultation', {
+        description:'Scroll the page to the free consultation booking form',
+        run:function(){ location.hash='#consult'; return {ok:true}; }
+      });
+      mcp.registerTool('submit_consultation_request', {
+        description:'Submit a free consultation request with name, email, and service',
+        parameters:{name:'string', email:'string', service:'string'},
+        run:function(args){
+          if(!args||!args.name||!args.email) return {ok:false,error:'name and email required'};
+          document.getElementById('name').value=args.name;
+          document.getElementById('email').value=args.email;
+          if(args.service) document.getElementById('service').value=args.service;
+          return submitConsultation({name:args.name,email:args.email,service:args.service||'Not sure yet'});
+        }
+      });
+      mcp.registerTool('list_services', {
+        description:'List the accounting services Review Life offers',
+        run:function(){ return {services:['Tax Preparation','Bookkeeping','Financial Planning','Business Advisory']}; }
+      });
+      if(typeof mcp.init==='function') mcp.init();
+      window.__reviewLifeMCP = mcp;
+    }catch(e){ /* no-op */ }
+  }
+  if(document.readyState!=='loading') initWebMCP();
+  else document.addEventListener('DOMContentLoaded', initWebMCP);
+})();
+</script>
+<!-- WebMCP library (loaded if available in host environment) -->
+<script src="https://cdn.jsdelivr.net/npm/@webmcp/client/dist/webmcp.min.js" async onerror="this.remove()"></script>
+</body>
+</html>
